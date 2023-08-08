@@ -1,0 +1,19 @@
+{
+  "Name": "Not Blood Eye",
+  "Author": "Woowz11",
+  "Description": "Я НЕ ПОВЕРИЛ!",
+  "ModVersion": "0.0.1",
+  "GameVersion": "1.26.6",
+  "ThumbnailPath": "mod.png",
+  "EntryPoint": "NBE.BaseNBE",
+  "Tags": [
+    "Fun",
+    "Realistic"
+  ],
+  "Scripts": [
+    "Base.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null
+}
